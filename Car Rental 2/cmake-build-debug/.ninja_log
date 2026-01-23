@@ -1,0 +1,10 @@
+# ninja log v6
+5	1960	7909034097998524	CMakeFiles/CarRental2.dir/Car.cpp.obj	1ab5b42358e81dc2
+14	2730	7909035220031255	CMakeFiles/CarRental2.dir/Costumer.cpp.obj	aa75e05fbec07bb6
+24	2754	7909035220140973	CMakeFiles/CarRental2.dir/Person.cpp.obj	ecbf887a6465f178
+20	3019	7909035220091104	CMakeFiles/CarRental2.dir/ManageSystem.cpp.obj	2dc4212f8ac736a9
+2754	4815	7909035247428019	CMakeFiles/CarRental2.dir/Car_Rental_2.cpp.obj	e9a3c86c5ea14133
+4	314	7909038110403477	build.ninja	5d97275e3ce2384c
+14	305	7909038110882200	CarRental2.exe	9b3264a1560928b7
+10	1968	7909039811698483	CMakeFiles/CarRental2.dir/Car_Rental_2.cpp.obj	e9a3c86c5ea14133
+1969	2207	7909039831286106	CarRental2.exe	9b3264a1560928b7

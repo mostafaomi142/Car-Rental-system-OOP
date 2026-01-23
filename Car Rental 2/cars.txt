@@ -1,0 +1,2 @@
+sedan  mercedes  2022  2022  black  price: 2500
+suv  tesla  cypertruck  2024  grey  price: 10000
